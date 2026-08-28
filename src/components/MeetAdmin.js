@@ -14,7 +14,7 @@ export default function MeetAdmin() {
           className="flex-1 relative z-10"
         >
           <img
-            src="https://i.ibb.co.com/nM76705K/655b9bd17d3d.jpg"
+            src="https://i.ibb.co.com/WNfXhmrj/Whats-App-Image-2026-08-28-at-16-56-10.jpg"
             alt="Ahsan Labib Ramin"
             className="w-full max-w-sm mx-auto rounded-2xl shadow-2xl border-4 border-indigo-100 dark:border-indigo-900/30 object-cover aspect-square"
           />
