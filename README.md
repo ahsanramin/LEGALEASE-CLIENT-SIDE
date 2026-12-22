@@ -1,5 +1,11 @@
 # ⚖️ LegalEase Enterprise Client — Premium B2C SaaS Legal Platform
 
+🔗 **Live Site:** https://legalease-client-side.vercel.app
+
+## 📌 Overview
+
+LegalEase is a responsive legal-services web application where clients can browse lawyers, send hiring requests and pay consultation fees, lawyers can manage requests and profiles, and admins can manage users and view analytics. This repository contains the Next.js client; it talks to a separate Express.js / MongoDB server API.
+
 [![Next.js](https://img.shields.io/badge/Next.js-16.x-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19.x-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
@@ -59,3 +65,72 @@ graph TD
         B
         C -- "AuthContext" --> G["LocalStorage JWT & User State"]
     end
+```
+
+---
+
+## 🛠️ Technologies Used
+
+- Next.js (App Router) and React
+- JavaScript
+- Tailwind CSS
+- Framer Motion, Swiper, Recharts
+- Better Auth and Google OAuth
+- Stripe payments
+- Axios, React Hook Form, Zod
+
+## 📦 Dependencies
+
+Main runtime dependencies (see `package.json` for the full list and versions):
+
+- `next`, `react`, `react-dom` — application framework and UI
+- `better-auth`, `@react-oauth/google` — authentication
+- `@stripe/stripe-js`, `@stripe/react-stripe-js` — payments
+- `axios`, `react-hook-form`, `zod` — API calls, forms and validation
+- `framer-motion`, `lucide-react`, `swiper`, `recharts`, `react-hot-toast`, `next-themes` — UI, animation and charts
+
+Dev dependencies include `tailwindcss`, `@tailwindcss/postcss`, `eslint` and `eslint-config-next`.
+
+## 🚀 Getting Started (Run Locally)
+
+### Prerequisites
+- Node.js 18 or newer
+- npm
+- The LegalEase server API running locally or a deployed API URL
+
+### Step-by-step
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ahsanramin/LEGALEASE-CLIENT-SIDE.git
+   ```
+2. Move into the project folder:
+   ```bash
+   cd LEGALEASE-CLIENT-SIDE
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+4. Create a `.env.local` file in the project root and add your own values (API base URL, auth URL, Google client ID and Stripe publishable key). Never commit real secret values.
+5. Run the development server:
+   ```bash
+   npm run dev
+   ```
+6. Open http://localhost:3000 in your browser.
+7. For a production build:
+   ```bash
+   npm run build
+   npm run start
+   ```
+
+## 🔗 Live Links & Resources
+
+- 🌐 Live website: https://legalease-client-side.vercel.app
+- 🖥️ Server repository: https://github.com/ahsanramin/LEGALEASE-SERVER-SIDE
+- 👨‍💻 Developer portfolio: https://ahsans-labib-ramin-portfolio.vercel.app
+- 📧 Email: ahsanramin25@gmail.com
+
+## 👨‍💻 Developer
+
+**Ahsan Labib Ramin** — Full-Stack Web Developer, Netrokona, Bangladesh
